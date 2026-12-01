@@ -1,0 +1,231 @@
+/* 心理戦じゃんけん 専用のスタイル（sample.css の後に読み込んで上書きする） */
+
+body {
+    font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    background: #1e1b2e;
+    color: #f1eefc;
+    margin: 0;
+    text-align: center;
+}
+
+/* sample.css の header / main / footer の指定（白背景・高さ・線）を打ち消す */
+header,
+main,
+footer {
+    background: transparent;
+    height: auto;
+    border: none;
+    padding: 0;
+    display: block;
+    float: none;
+    position: static;
+    width: 100%;
+    text-align: center;
+}
+
+main div {
+    font-size: 16px;
+}
+
+/* sample.css の p（高さ200px・文字200%）を打ち消す */
+header p.sub {
+    height: auto;
+    border: none;
+    font-size: 14px;
+    margin: 0 0 20px;
+}
+
+/* sample.css の ul（上線・table表示）と li（枠線・table-cell）を打ち消す */
+main ul {
+    border: none;
+    width: auto;
+    table-layout: auto;
+}
+
+main ul li {
+    border: none;
+}
+
+header h1 {
+    margin: 32px auto 4px;
+    padding: 0;
+    text-align: center;
+    line-height: 1.3;
+    letter-spacing: 0.1em;
+    color: #f1eefc;
+    font-size: 36px;
+}
+
+.sub {
+    color: #a99fd1;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* コンピュータの吹き出し */
+.pc-area {
+    max-width: 480px;
+    margin: 0 auto 24px;
+}
+
+.face {
+    font-size: 56px;
+}
+
+#declare {
+    background: #fff;
+    color: #1e1b2e;
+    border-radius: 16px;
+    padding: 16px;
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+    margin-top: 8px;
+}
+
+#declare::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-bottom-color: #fff;
+    border-width: 0 10px 12px;
+}
+
+#inner_voice {
+    color: #a99fd1;
+    font-size: 14px;
+    min-height: 20px;
+    margin-top: 8px;
+}
+
+/* 手のボタン */
+#hands {
+    list-style: none;
+    padding: 0;
+    margin: 16px auto;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+ul li {
+    background: #6c5ce7;
+    padding: 16px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 18px;
+    user-select: none;
+    transition: transform 0.1s, background 0.2s;
+}
+
+ul li:hover {
+    background: #8577f0;
+    transform: translateY(-2px);
+}
+
+ul.disabled li {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.result-box {
+    margin: 16px auto;
+    max-width: 480px;
+    background: #2b2740;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+#judgment {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+#reveal {
+    color: #ffd479;
+    min-height: 20px;
+}
+
+main .score {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+main #judgment {
+    font-size: 32px;
+}
+
+/* 思考パターン分析 */
+#analysis {
+    display: none;
+    max-width: 480px;
+    margin: 16px auto;
+    background: #fff4d6;
+    color: #3a2e00;
+    border-radius: 12px;
+    padding: 16px 20px;
+    text-align: left;
+}
+
+main #analysis div {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+main #analysis .analysis-title {
+    font-weight: bold;
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+main #analysis .analysis-type {
+    font-size: 22px;
+    font-weight: bold;
+    color: #c0392b;
+    margin: 4px 0 8px;
+}
+
+#reset_btn {
+    background: transparent;
+    color: #a99fd1;
+    border: 1px solid #a99fd1;
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+
+#reset_btn:hover {
+    background: #a99fd1;
+    color: #1e1b2e;
+}
+
+#history {
+    list-style: none;
+    padding: 0;
+    display: block;
+    max-width: 480px;
+    margin: 0 auto 40px;
+    font-size: 13px;
+    color: #a99fd1;
+    text-align: left;
+}
+
+#history li {
+    display: block;
+    background: none;
+    padding: 4px 8px;
+    font-size: 13px;
+    cursor: default;
+    border-bottom: 1px solid #3a3555;
+}
+
+#history li:hover {
+    transform: none;
+    background: none;
+}
