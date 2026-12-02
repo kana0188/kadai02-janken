@@ -10,6 +10,7 @@
 
 ## ③アプリのデプロイURL
 デプロイしている場合はURLを記入（任意）
+https://kana0188.github.io/kadai02-janken/janken.html
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 - ID: 〇〇〇〇〇〇〇〇
